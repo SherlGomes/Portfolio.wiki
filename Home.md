@@ -1,7 +1,7 @@
 # Table Of Contents
 1. [Heading 1](#Heading-1)
 2. [My German Shepherd Puppy Nala](#my-german-shepherd-puppy-nala)
-3. [How To Train Your GSD](#contact-information)
+3. [How To Train Your GSD](#how-to-train-your-gsd)
 4. [Contact Information](#contact-information)
 
 # Heading 1
