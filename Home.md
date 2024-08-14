@@ -7,7 +7,7 @@ Welcome to the Portfolio wiki!
 | col1 text | col2 text | col3 text |
 
 ## Heading 2
-![](https://github.com/SherlGomes/Portfolio/blob/main/pexels-click-to-focus-560945484-27124732.jpg)
+![Nala GSD](https://github.com/SherlGomes/Portfolio/blob/main/WhatsApp%20Image%202024-08-14%20at%2011.29.27%20AM.jpeg)
 Here is my text
 
 ### Heading 3
