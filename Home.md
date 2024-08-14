@@ -1,7 +1,7 @@
 # Table Of Contents
 1. [Heading 1](#Heading-1)
 2. [My German Shepherd Puppy Nala](#my-german-shepherd-puppy-nala)
-3. [How To Train Your Puppy](#contact-information)
+3. [How To Train Your GSD](#contact-information)
 4. [Contact Information](#contact-information)
 
 # Heading 1
@@ -16,7 +16,7 @@
 
 Here is my text
 
-### How To Train Your Puppy
+### How To Train Your GSD
 <div align="left">
       <a href="https://www.youtube.com/watch?v=c9zbP90BMfc">
          <img src="https://img.youtube.com/vi/c9zbP90BMfc/0.jpg" style="width:100%;">>
