@@ -8,6 +8,9 @@ Welcome to the Portfolio wiki!
 
 ## Heading 2
 ![Nala GSD](https://github.com/SherlGomes/Portfolio/blob/main/WhatsApp%20Image%202024-08-14%20at%2011.29.27%20AM.jpeg)
+
+<img src="https://github.com/SherlGomes/Portfolio/blob/main/WhatsApp%20Image%202024-08-14%20at%2011.29.27%20AM.jpeg" width=50% height=50%>
+
 Here is my text
 
 ### Heading 3
