@@ -1,6 +1,7 @@
 # Table Of Contents
-1. [My Topic Title](#Heading-1)
-2. [My topic subtitle](##My-German-Shepherd-Puppy-Nala)
+1. [Heading 1](#Heading-1)
+2. [My German Shepherd Puppy Nala](#my-german-shepherd-puppy-nala)
+3. [Contact Information](#my-german-shepherd-puppy-nala)
 
 # Heading 1
 
@@ -14,7 +15,7 @@
 
 Here is my text
 
-### Heading 3
+### Contact Information
 [sherl.gomez05@gmail.com](mailto:sherl.gomez05@gmail.com)
 
 #### Heading 4
