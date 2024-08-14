@@ -1,7 +1,7 @@
 # Table Of Contents
 1. [Heading 1](#Heading-1)
 2. [My German Shepherd Puppy Nala](#my-german-shepherd-puppy-nala)
-3. [Contact Information](#my-german-shepherd-puppy-nala)
+3. [Contact Information](#contact-information)
 
 # Heading 1
 
